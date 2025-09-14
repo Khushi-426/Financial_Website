@@ -1,0 +1,116 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(90deg, #1e90ff, #00bcd4);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ---------------- Logo ---------------- */
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    user-select: none;
+}
+
+/* ---------------- Navigation ---------------- */
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    outline: none;
+}
+
+/* ---------------- Call to Action Button ---------------- */
+.cta-button {
+    background-color: #ff4081;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+    background-color: #f50057;
+    outline: none;
+}
+
+/* ---------------- Mode Toggle Button ---------------- */
+.mode-toggle {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.mode-toggle:hover,
+.mode-toggle:focus {
+    background: white;
+    color: #1e90ff;
+    outline: none;
+}
+
+/* ---------------- Dark Mode Support ---------------- */
+body.dark-mode .header {
+    background: linear-gradient(90deg, #0a84ff, #0097a7);
+    color: #f1f1f1;
+}
+
+body.dark-mode .mode-toggle {
+    border-color: #f1f1f1;
+    color: #f1f1f1;
+}
+
+body.dark-mode .mode-toggle:hover {
+    background-color: #f1f1f1;
+    color: #0a84ff;
+}
+
+/* ---------------- Responsive Tweaks ---------------- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.8rem;
+    }
+
+    .nav-links a,
+    .cta-button,
+    .mode-toggle {
+        width: 100%;
+        text-align: center;
+    }
+}

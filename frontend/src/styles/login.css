@@ -1,0 +1,81 @@
+/* ---------------- Login Container ---------------- */
+.login-container {
+    max-width: 400px;
+    margin: 4rem auto;
+    padding: 2.5rem;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode .login-container {
+    background-color: #1f1f1f;
+    color: #f1f1f1;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------------- Heading ---------------- */
+.login-container h2 {
+    color: #1e90ff;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+body.dark-mode .login-container h2 {
+    color: #00bcd4;
+}
+
+/* ---------------- Form ---------------- */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* Input fields */
+.login-form input {
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    outline: none;
+}
+
+.login-form input:focus {
+    border-color: #1e90ff;
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.2);
+}
+
+/* Button */
+.login-form button {
+    background: linear-gradient(to right, #ff4081, #f50057);
+    color: white;
+    font-weight: 600;
+    padding: 0.8rem 1rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-form button:hover,
+.login-form button:focus {
+    transform: scale(1.03);
+    outline: none;
+}
+
+/* ---------------- Responsive Tweaks ---------------- */
+@media (max-width: 480px) {
+    .login-container {
+        margin: 2rem 1rem;
+        padding: 2rem 1.5rem;
+    }
+
+    .login-container h2 {
+        font-size: 1.6rem;
+    }
+}

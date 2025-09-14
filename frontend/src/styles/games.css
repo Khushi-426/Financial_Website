@@ -1,0 +1,88 @@
+/* Base styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* App layout */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Games container */
+.games-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Game card styling */
+.game-card {
+    width: 100%;
+    max-width: 320px;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Input and button styles */
+.game-card input,
+.game-card button {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0 1rem;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+/* Input focus for accessibility */
+.game-card input:focus,
+.game-card button:focus {
+    outline: 2px solid #f50057;
+    outline-offset: 2px;
+}
+
+/* Button styles */
+.game-card button {
+    background: linear-gradient(to right, #ff4081, #f50057);
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.game-card button:hover {
+    background: linear-gradient(to right, #f50057, #ff4081);
+}
+
+/* Responsive improvements */
+@media (max-width: 600px) {
+    .games-container {
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .game-card {
+        padding: 1.5rem;
+    }
+}
